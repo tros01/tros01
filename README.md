@@ -109,46 +109,16 @@ Currently being curated.
 
 Currently being curated.
 
-### Labour Force Survey helpers
-
-Folder: [ukds_data](https://github.com/tros01/econometrics_projects/tree/main/ukds_data)
-
-tl;dr
-
-**Goal**: Simplify locating, recoding and renaming variables in the Labour Force Survey and Understanding Society datasets.
-
-**Data**: Available from the [UK Data Service](https://ukdataservice.ac.uk/). Requires individual registration.
-
-**Toolbox**: R, tidyverse; Python, pandas, polars
-
-**Results**: We have some useful functions that enable us to extract individual files directly from the original zip archives. Most importantly, we have functions that parse the archived data data dictionary and construct one dictionary mapping variable onto column positions and variable labels; and another dictionary mapping variables onto code-label pairs. This solution substantially simplifies looking up, recoding and renaming variables in the R or Python environment.
-
 ## Casual doodles
 
 *Short projects answering interesting questions.*
 
-### Are we getting wetter as well as hotter? A look at extreme precipitation in England and Wales
-
-Notebook: [precipitation_in_england_and_wales-r](https://github.com/tros01/casual_doodles/blob/main/precipitation_in_england_and_wales/precipitation_in_england_and_wales-r.ipynb)
-
-<img src="https://github.com/tros01/casual_doodles/blob/7e083fcb5c125ca491b2c0568781f4ae362ce8ec/precipitation_in_england_and_wales/precipitation_in_england_and_wales_headline.png" alt="A forest diagram of eight measures of precipitation in England and Wales." width="100%"/>
-
-tl;dr
-
-**Goal**: We analyse Met Office precipitation data to see whether precipitation patterns change over time.
-
-**Data**: UK Met Office precipitation time series.
-
-**Methodology**: Extreme precipitation indices, rolling statistics, graphing and non-parametric statistical inference.
-
-**Toolbox**: R, tidyverse, tidyverts, httr2, rvest, zoo, trends.
-
-**Results**: We have found visual traces of a development in extreme precipitation patterns but no statistical significance with the exception of the total count of very wet days and total precipitation on very wet days. These two indices alone clear the 5% threshold of significance. Perhaps the most surprising finding is the absence of an evolving pattern in the precipitation concentration index, which indicates that the yearly distribution of precipitation is stable.
+Currently being curated.
 
 ## Certification
 
 <p>
-Introduction to Data Analytics and Machine Learning with Python (in progress)<br>
+<a href="https://openbadgefactory.com/obv3/credentials/4a0c6bd0e2704f53d95949a2b8479b9698c9bc71" title="Introduction to Data Analytics and Machine Learning with Python">Introduction to Data Analytics and Machine Learning with Python</a><br>
 City St George's, University of London
 </p>
 
